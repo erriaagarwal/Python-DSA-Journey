@@ -1,18 +1,10 @@
 # Performing all Arithmetic operation
-a = int(input("Enter First Number:"))
-b = int(input("Enter Second Number:"))
-addition = a + b
-subtraction = a - b
-multiplication = a * b
-division = a / b
-floor_division = a // b
-modulus = a % b
-exponent = a ** b
-print ("Arithmetic operation of numbers", a, "and", b, "are")
-print("Addition =", addition)
-print("Subtraction =", subtraction)
-print("Multiplication =", multiplication)
-print("Division =", division)
-print("Floor Division =", floor_division)
-print("Modulus =", modulus)
-print("Exponent =", exponent)
+a = float(input("Enter First Number:"))
+b = float(input("Enter Second Number:"))
+print(f"Addition = {a + b}")
+print(f"Subtraction = {a - b}")
+print(f"Multiplication = {a * b}")
+print(f"Division = {a / b}")
+print(f"Floor division = {a // b}")
+print(f"Modulus = {a % b}")
+print(f"Exponent = {a ** b}")

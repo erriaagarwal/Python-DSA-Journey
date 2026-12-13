@@ -1,3 +1,2 @@
-s = int(input("Enter side of square:"))
-area = s * s
-print("Area of square is", area)
+s = float(input("Enter side of square:"))
+print(f"Area of square is {s * s}") 
