@@ -1,2 +1,2 @@
-str = "Python"
-print(str[::-1])
+word = "Python"
+print(word[::-1])

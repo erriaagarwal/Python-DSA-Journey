@@ -1,4 +1,2 @@
-str = "   Ria   "
-str = str.removeprefix("   ")
-str = str.removesuffix("   ")
-print(str)
+word = "   Ria   "
+print(word.strip())
