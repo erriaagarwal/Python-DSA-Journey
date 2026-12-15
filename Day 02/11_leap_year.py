@@ -1,5 +1,10 @@
-leap_year = int(input("Enter Year you want to check: "))
-if(leap_year % 4 == 0):
-    print("Its a Leap Year")
+year = int(input("Enter a year: "))
+
+if year % 400 == 0:
+    print("Leap year")
+elif year % 100 == 0:
+    print("Not a leap year")
+elif year % 4 == 0:
+    print("Leap year")
 else:
-    print("Not a Leap Year")
+    print("Not a leap year")

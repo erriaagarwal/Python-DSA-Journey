@@ -1,16 +1,16 @@
-marks = float(input("Enter Student Marks: "))
-if(marks >= 90 and marks <= 100):
+marks = float(input("Enter student marks: "))
+
+if marks < 0 or marks > 100:
+    print("Invalid marks")
+elif marks >= 90:
     print("Grade A+")
-elif(marks >= 80 and marks <= 89):
+elif marks >= 80:
     print("Grade A")
-elif(marks >= 70 and marks <= 79):
+elif marks >= 70:
     print("Grade B")
-elif(marks >= 60 and marks <= 69):
+elif marks >= 60:
     print("Grade C")
-elif(marks >= 40 and marks <= 59):
+elif marks >= 40:
     print("Grade D")
-elif(marks < 40 and marks > 0):
+else:
     print("Fail")
-elif(marks > 100 or marks < 0):
-    print("Invalid Marks")
-              
