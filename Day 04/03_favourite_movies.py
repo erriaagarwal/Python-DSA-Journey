@@ -1,17 +1,17 @@
 movies = []
-mov_1 = input("Enter 1st movie name: ")
-mov_2 = input("Enter 2nd movie name: ")
-mov_3 = input("Enter 3rd movie name: ")
-movies.append(mov_1)
-movies.append(mov_2)
-movies.append(mov_3)
+movies.append(input("Enter 1st movie name: "))
+movies.append(input("Enter 2nd movie name: "))
+movies.append(input("Enter 3rd movie name: "))
 print(movies)
-mov_4 = input("Enter 4th movie you want to add: ")
-movies.append(mov_4)
+movies.append(input("Enter 4th movie you want to add: "))
 print(movies)
-mov_5 = input("Enter 5th movie you want to add at index 1: ")
-movies.insert(1,mov_5)
+mov_add = movies.append(input("Enter 5th movie you want to add at index 1: "))
+movies.insert(1,mov_add)
 print(movies)
 remove_mov = input("Enter movie that you want to remove from this list: ")
-movies.remove(remove_mov)
+if remove_mov in movies:
+    movies.remove(remove_mov)
+else:
+    print("Movie not found")
+
 print(movies)
