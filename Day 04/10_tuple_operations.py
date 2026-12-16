@@ -1,0 +1,10 @@
+grades = ("A", "B", "A", "C", "A", "B", "D")
+print(len(grades))
+print(grades.count("A"))
+print(grades.index("B"))
+print(grades[-3:])
+list_grades = list(grades)
+list_grades.sort()
+tuple_grade = tuple(list_grades)
+print(tuple_grade)
+
