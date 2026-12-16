@@ -1,0 +1,23 @@
+marks = []
+marks_1 = float(input("Enter your marks for 1st subject: "))
+marks_2 = float(input("Enter your marks for 2nd subject: "))
+marks_3 = float(input("Enter your marks for 3rd subject: "))
+marks_4 = float(input("Enter your marks for 4th subject: "))
+marks_5 = float(input("Enter your marks for 5th subject: "))
+marks.append(marks_1)
+marks.append(marks_2)
+marks.append(marks_3)
+marks.append(marks_4)
+marks.append(marks_5)
+total = sum(marks)
+average = total / 5
+highest_marks = max(marks)
+lowest_marks = min(marks)
+percentage_marks = (total / 500) * 100
+print(marks)
+print(type(marks))
+print(total)
+print(average)
+print(highest_marks)
+print(lowest_marks)
+print(percentage_marks)
