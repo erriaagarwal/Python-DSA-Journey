@@ -1,0 +1,8 @@
+word = input("Enter a word: ")
+list_character = list(word)
+unique_character = set(list_character)
+print(unique_character)
+print(len(list_character))
+print(len(unique_character))
+repeated_occurence = len(list_character) - len(unique_character)
+print(repeated_occurence)
