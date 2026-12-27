@@ -1,7 +1,12 @@
 n = 12345
 reverse = 0
+original = n
 while n > 0:
     q,r = divmod(n,10)
     reverse = reverse * 10 + r
     n = q
 print(reverse)
+if reverse == original:
+    print("true")
+else:
+    print("False")
