@@ -9,3 +9,5 @@ def character_frequency(n):
             return i
 
     return None 
+n = input("Enter text: ")
+print(character_frequency(n))
